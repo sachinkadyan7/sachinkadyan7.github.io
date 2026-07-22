@@ -6,6 +6,7 @@ permalink: /teaching/2021-fall-natural_language_processing
 venue: "Department of Computer Science, Columbia University"
 date: 2021-09-01
 location: "New York, NY, USA"
+excerpt: 'A course by Prof. Yassine Benajiba where I taught Autoencoders, CNNs, RNNs, and the Attention Mechanism.'
 ---
 I was a Teaching Assistant and Instructor for the Natural Language Processing course taught by Prof. Yassine Benajiba during the Fall 2021 semester.
 
