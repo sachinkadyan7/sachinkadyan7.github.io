@@ -1,6 +1,7 @@
 ---
 title: "[Preprint] OpenFold: Retraining AlphaFold2 yields new insights into its learning mechanisms and capacity for generalization"
 collection: publications
+category: preprints
 permalink: /publication/2022-11-24-openfold_preprint
 excerpt: 'Here we report OpenFold, a fast, memory-efficient, and trainable implementation of AlphaFold2, and OpenProteinSet, the largest public database of protein multiple sequence alignments. We use OpenProteinSet to train OpenFold from scratch, fully matching the accuracy of AlphaFold2. Having established parity, we assess OpenFold&#39;s capacity to generalize across fold space by retraining it using carefully designed datasets.'
 date: 2022-11-24

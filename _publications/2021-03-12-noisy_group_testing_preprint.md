@@ -1,6 +1,7 @@
 ---
 title: "[Preprint] A Recovery Algorithm and Pooling Designs for One-Stage Noisy Group Testing Under the Probabilistic Framework"
 collection: publications
+category: preprints
 permalink: /publication/2021-03-12-noisy_group_testing_preprint
 excerpt: 'The main contributions of this paper include a practical one-stage group testing protocol guided by maximizing pool entropy and a maximum-likelihood recovery algorithm under the probabilistic framework.'
 date: 2021-03-12

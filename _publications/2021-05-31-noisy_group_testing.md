@@ -1,6 +1,7 @@
 ---
 title: "A Recovery Algorithm and Pooling Designs for One-Stage Noisy Group Testing Under the Probabilistic Framework"
 collection: publications
+category: conferences
 permalink: /publication/2021-05-31-noisy_group_testing
 excerpt: 'The main contributions of this paper include a practical one-stage group testing protocol guided by maximizing pool entropy and a maximum-likelihood recovery algorithm under the probabilistic framework.'
 date: 2021-05-31
